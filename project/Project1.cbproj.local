@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2025/05/28 09:13:13.000.688,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/05/28 09:13:13.000.783,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/06/02 08:59:54.000.540,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/06/02 08:59:54.000.129,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/06/02 09:14:03.000.306,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1.cbproj=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1.cbproj</Transaction>
+    <Transaction>2025/06/02 09:14:06.000.695,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1.cbproj=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1.cbproj</Transaction>
+    <Transaction>2025/06/11 08:54:39.000.234,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Sanding2TopoCalc.dfm=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.dfm</Transaction>
+    <Transaction>2025/06/11 08:54:39.000.234,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Sanding2TopoCalc.cpp=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/06/11 08:54:39.000.234,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Sanding2TopoCalc.h=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.h</Transaction>
+    <Transaction>2025/08/05 09:25:59.000.803,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/08/05 09:26:00.000.104,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/10/21 13:41:55.000.697,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/10/21 13:41:56.000.311,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/10/22 08:32:49.000.128,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/10/22 08:32:49.000.238,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/10/22 09:09:32.000.066,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/10/22 09:09:32.000.512,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/10/22 09:11:16.000.006,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2025/10/22 09:11:16.000.161,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/12/09 09:13:14.000.411,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2025/12/09 09:13:14.000.426,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2026/02/04 13:09:32.000.217,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2026/02/04 13:09:32.000.157,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2026/02/10 09:01:46.000.395,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2026/02/10 09:01:46.000.369,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2026/03/24 09:44:43.000.434,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp</Transaction>
+    <Transaction>2026/03/24 09:44:43.000.370,=C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2026/03/24 09:45:52.000.370,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.cpp=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Unit1.cpp</Transaction>
+    <Transaction>2026/03/24 09:45:52.000.370,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.h=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Unit1.h</Transaction>
+    <Transaction>2026/03/24 09:45:52.000.370,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Unit1.dfm</Transaction>
+    <Transaction>2026/03/24 09:46:40.000.751,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1PCH1.h=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Project1PCH1.h</Transaction>
+    <Transaction>2026/03/24 09:46:40.000.783,C:\Users\cepag\Documents\Embarcadero\Studio\Projects\Project1.cbproj=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Project1.cbproj</Transaction>
+    <Transaction>2026/04/14 09:59:37.000.684,C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Unit1.cpp=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\U_HzCalc.cpp</Transaction>
+    <Transaction>2026/04/14 09:59:37.000.684,C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Unit1.h=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\U_HzCalc.h</Transaction>
+    <Transaction>2026/04/14 09:59:37.000.684,C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\Unit1.dfm=C:\Users\cepag\Documents\2025_Henrique\Github\HZCalc\U_HzCalc.dfm</Transaction>
+  </Transactions>
+</BorlandProject>
